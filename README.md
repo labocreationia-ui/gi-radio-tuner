@@ -7,7 +7,7 @@ morceau par morceau, sans perte de qualité. Il ouvre directement les tuners `.d
 
 ## Télécharger
 
-👉 **[Dernière version](https://github.com/web1099appli-lab/gi-radio-tuner/releases/latest)** :
+👉 **[Dernière version](https://github.com/labocreationia-ui/gi-radio-tuner/releases/latest)** :
 `GI-RadioTuner-Setup-x.y.z.exe` (installeur) ou `GI-RadioTuner-Portable-x.y.z.exe` (sans installation).
 
 Le logiciel n'est pas signé par un certificat payant : si Windows affiche « Windows a protégé votre
