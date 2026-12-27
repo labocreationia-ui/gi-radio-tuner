@@ -34,3 +34,4 @@ GI-Radio Tuner utilise les composants libres suivants, distribués selon leur pr
 - Electron (licence MIT) et Chromium (licences diverses) : voir les fichiers LICENSE.electron.txt et LICENSES.chromium.html dans le dossier d'installation.
 - sql.js (licence MIT), basé sur SQLite (domaine public).
 - hls.js (licence Apache 2.0).
+- music-metadata (licence MIT).
